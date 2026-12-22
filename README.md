@@ -12,21 +12,19 @@
 
 <h2 id="a1"><a href="#a1"><img src="./assets/faixa-a1.webp" height="68" alt="A1. Quem está tocando"></a></h2>
 
-Engenharia de software para problemas em que a decisão técnica tem consequência: arquitetura de sistemas distribuídos, contratos bem definidos entre módulos, confiabilidade sob carga e código que continua simples depois de crescer.
+### Software que continua simples depois de crescer
 
-O melhor trabalho é silencioso e acontece antes de a complexidade virar dívida. Entre uma entrega e outra, café quente e um disco girando.
+Arquitetura de sistemas distribuídos, contratos bem definidos entre módulos e confiabilidade sob carga. Boa parte desse trabalho é silenciosa: remover o que não precisa existir antes que a complexidade vire dívida.
 
-> Engenharia não é adicionar o que impressiona: é remover o que não precisa existir.
+Entre uma entrega e outra, café quente e um disco girando.
 
-**Disponível para novos projetos.** Atuação a partir do Brasil, em português, inglês e espanhol.
+**Disponível para novos projetos**, a partir do Brasil, em português, inglês e espanhol.
 
 <a href="https://agnesmillie.github.io/agnesmillie-portfolio/"><img src="./assets/botao-portfolio.webp" height="54" alt="Visitar o portfólio"></a>
 
 <br>
 
 <h2 id="a2"><a href="#a2"><img src="./assets/faixa-a2.webp" height="68" alt="A2. As gravações"></a></h2>
-
-Projetos autorais de código aberto, do backend à interface.
 
 <p>
 <a href="https://github.com/AgnesMillie/eventflow-platform"><img src="./assets/disco-eventflow.webp" width="408" alt="EventFlow: gestão de eventos com autenticação e permissões por papel de acesso. NestJS, React, TypeScript, MySQL e Docker."></a>
@@ -43,7 +41,7 @@ Projetos autorais de código aberto, do backend à interface.
 
 <img src="./assets/instrumento-teclado.webp" width="132" height="116" align="left" alt=""> <br>
 **Desenvolvimento full stack**<br>
-Interfaces modernas e APIs robustas, do frontend ao backend corporativo.<br>
+Interfaces modernas e APIs robustas, do frontend ao backend.<br>
 `React` `Next.js` `Angular` `Vue` `Redux` `Flutter` `Node.js` `Express` `NestJS` `Laravel` `Django` `Jest`
 
 <br clear="all">
@@ -57,7 +55,7 @@ Infraestrutura escalável, entrega contínua e orquestração de microsserviços
 
 <img src="./assets/instrumento-sintetizador.webp" width="132" height="116" align="left" alt=""> <br>
 **Inteligência artificial e automação**<br>
-Aprendizado de máquina, processamento de linguagem natural e automação de processos empresariais.<br>
+Aprendizado de máquina, linguagem natural e automação de processos.<br>
 `Python` `TensorFlow` `PyTorch` `OpenCV`
 
 <br clear="all">
@@ -71,42 +69,38 @@ Modelagem, desempenho e integridade em bancos relacionais e NoSQL.<br>
 
 <img src="./assets/instrumento-plugue.webp" width="132" height="116" align="left" alt=""> <br>
 **Integração de sistemas**<br>
-REST, GraphQL, mensageria e integrações corporativas complexas.<br>
+REST, GraphQL e mensageria para integrar sistemas corporativos.<br>
 `GraphQL` `FastAPI` `Spring` `Kafka` `Postman`
 
 <br clear="all">
 
 <img src="./assets/instrumento-fones.webp" width="132" height="116" align="left" alt=""> <br>
 **Interface e design systems**<br>
-Experiências digitais claras, acessíveis e consistentes.<br>
+Experiências claras, acessíveis e consistentes.<br>
 `Figma` `Tailwind` `Sass` `Material UI`
 
 <br clear="all">
 
 <h2 id="b1"><a href="#b1"><img src="./assets/faixa-b1.webp" height="68" alt="B1. Os instrumentos"></a></h2>
 
-A mesa de som mostra o peso de cada linguagem nos projetos públicos.
-
 <img src="./profile/mesa-de-som.webp" width="100%" alt="Mesa de som com uma linguagem por canal: TypeScript 46%, HTML 20%, CSS 15%, JavaScript 10%, Python 5%.">
 
-**Linguagens:** Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin.<br>
-**Nível especialista:** React, Node.js, Docker, Python, PostgreSQL, APIs REST e Tailwind.<br>
-**Nível avançado:** AWS, TensorFlow, MongoDB, GraphQL e Figma.<br>
-**No dia a dia:** Git, GitHub, GitLab, Jira e VS Code.
+<table>
+<tr><th align="left">Linguagens</th><td>Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin</td></tr>
+<tr><th align="left">Nível especialista</th><td>React, Node.js, Docker, Python, PostgreSQL, APIs REST e Tailwind</td></tr>
+<tr><th align="left">Nível avançado</th><td>AWS, TensorFlow, MongoDB, GraphQL e Figma</td></tr>
+<tr><th align="left">No dia a dia</th><td>Git, GitHub, GitLab, Jira e VS Code</td></tr>
+</table>
 
 <br>
 
 <h2 id="b2"><a href="#b2"><img src="./assets/faixa-b2.webp" height="68" alt="B2. Rotação"></a></h2>
-
-As contribuições do ano no visor do amplificador: uma coluna por semana, com atualização diária.
 
 <img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 963 contribuições em 2026, até 22 de dezembro. Commits públicos: 50. Pull requests: 12. Atividade privada: 901.">
 
 <br>
 
 <h2 id="b3"><a href="#b3"><img src="./assets/faixa-b3.webp" height="68" alt="B3. Faixas bônus"></a></h2>
-
-Os recordes do ano até aqui.
 
 <img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 61 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 18,9 por semana.">
 
