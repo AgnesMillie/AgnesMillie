@@ -4,20 +4,26 @@
 //   GH_TOKEN=... node .github/scripts/build.mjs <perfil>
 //   node .github/scripts/build.mjs <perfil> --fixture dados.json   (sem rede)
 //
-// assets/   peças fixas: títulos, botões, capas dos projetos, símbolos
-// profile/  peças de dados: capa e números do ano vigente
+// assets/   peças fixas: títulos, botões, discos dos projetos, instrumentos, encerramento
+// profile/  peças de dados: capa, forma de onda, mesa de som e recordes do ano vigente
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { button, covers, heading, symbols } from './lib/art.mjs';
-import { hero, languages, monthly, rhythm, totals } from './lib/charts.mjs';
+import { button, heading, instruments, outro, sleeves } from './lib/art.mjs';
+import { hero, mixer, singles, waveform } from './lib/charts.mjs';
 import { fetchProfile } from './lib/github.mjs';
 import { currentYear, summarize } from './lib/metrics.mjs';
-import { THEMES } from './lib/theme.mjs';
 
-const IDENTITY = { name: ['Agnes', 'Millie'], role: 'Engenharia de Software Sênior' };
+const IDENTITY = { name: ['Agnes', 'Millie'], role: ['Engenharia de', 'Software Sênior'] };
 
-/** Uma versão da peça para cada tema do GitHub. */
-const themed = (name, draw) => Object.entries(THEMES).map(([id, theme]) => [`${name}-${id}.svg`, draw(theme)]);
+/** Ordem das faixas, a mesma das seções do README. */
+const TRACKS = {
+  A1: 'Quem está tocando',
+  A2: 'As gravações',
+  A3: 'O repertório',
+  B1: 'Os instrumentos',
+  B2: 'Rotação',
+  B3: 'Faixas bônus',
+};
 
 async function save(folder, files) {
   await mkdir(folder, { recursive: true });
@@ -36,19 +42,17 @@ const profile = fixture ? JSON.parse(await readFile(fixture, 'utf8')) : await fe
 const data = summarize(profile, period, login);
 
 await save('assets', [
-  ...themed('titulo-ano', (theme) => heading('O ano em curso', theme)),
-  ...themed('titulo-projetos', (theme) => heading('Projetos', theme)),
-  ...themed('titulo-areas', (theme) => heading('Áreas de atuação', theme)),
-  ...themed('botao-repositorios', (theme) => button('Ver repositórios', theme)),
-  ['botao-portfolio.svg', button('Ver portfólio', THEMES.light, { filled: true })],
-  ...covers(),
-  ...symbols(),
+  ...Object.entries(TRACKS).map(([track, label]) => [`faixa-${track.toLowerCase()}.svg`, heading(track, label)]),
+  ['botao-portfolio.svg', button('Visitar o portfólio', { play: true })],
+  ['botao-catalogo.svg', button('Ver o catálogo completo')],
+  ...sleeves(),
+  ...instruments(),
+  ['encerramento.svg', outro()],
 ]);
 await save('profile', [
   ['capa.svg', hero(data, IDENTITY)],
-  ...themed('total', (theme) => totals(data, theme)),
-  ...themed('meses', (theme) => monthly(data, theme)),
-  ...themed('ritmo', (theme) => rhythm(data, theme)),
-  ...themed('linguagens', (theme) => languages(data, theme)),
+  ['rotacao.svg', waveform(data)],
+  ['mesa-de-som.svg', mixer(data)],
+  ['faixas-bonus.svg', singles(data)],
 ]);
 console.log(`[ok] ${data.year}: ${data.total} contribuições até ${data.today}`);

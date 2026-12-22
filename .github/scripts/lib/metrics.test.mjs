@@ -1,7 +1,7 @@
 // node --test ".github/scripts/**/*.test.mjs"
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { currentYear, fullYear, languageShares, longestStreak, summarize } from './metrics.mjs';
+import { currentYear, fullYear, languageShares, longestStreak, summarize, weeklyTotals } from './metrics.mjs';
 
 const profile = (days, extra = {}) => ({
   contributionsCollection: {
@@ -55,8 +55,15 @@ test('dias de outro ano não entram no resumo', () => {
   const data = summarize(profile([['2025-12-31', 50], ['2026-01-01', 2]]), { year: 2026, today: '2026-01-07' }, 'x');
   assert.deepEqual(data.best, { date: '2026-01-01', count: 2 });
   assert.equal(data.activeDays, 1);
-  assert.equal(data.months[0], 2);
-  assert.equal(data.months[1], null);
+  assert.equal(data.weeks[0], 2);
+  assert.equal(data.weeks[1], null);
+});
+
+test('semanas somam todos os dias e separam zero de futuro', () => {
+  const days = fullYear(2026, '2026-01-15', new Map([['2026-01-01', 1], ['2026-01-07', 2], ['2026-01-15', 4]]));
+  const weeks = weeklyTotals(days);
+  assert.equal(weeks.length, 53);
+  assert.deepEqual(weeks.slice(0, 4), [3, 0, 4, null]);
 });
 
 test('primeiro dia do ano, ainda sem atividade', () => {

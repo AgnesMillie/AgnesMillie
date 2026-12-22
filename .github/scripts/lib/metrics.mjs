@@ -23,6 +23,16 @@ export function fullYear(year, today, counts) {
   return days;
 }
 
+/** Soma de cada bloco de sete dias desde 1º de janeiro, com `null` nos que não começaram. */
+export function weeklyTotals(days) {
+  const weeks = [];
+  for (let start = 0; start < days.length; start += 7) {
+    const counts = days.slice(start, start + 7).map((day) => day.count).filter((count) => count !== null);
+    weeks.push(counts.length ? counts.reduce((sum, count) => sum + count, 0) : null);
+  }
+  return weeks;
+}
+
 export function longestStreak(days) {
   let longest = 0;
   let running = 0;
@@ -57,18 +67,12 @@ export function summarize(profile, { year, today }, login) {
   const elapsed = days.filter((day) => day.count !== null);
   const total = calendar.totalContributions;
 
-  const months = Array.from({ length: 12 }, () => null);
-  for (const { date, count } of elapsed) {
-    const month = Number(date.slice(5, 7)) - 1;
-    months[month] = (months[month] ?? 0) + count;
-  }
-
   return {
     year,
     today,
     total,
     days,
-    months,
+    weeks: weeklyTotals(days),
     breakdown: [
       { label: 'Commits públicos', value: collection.totalCommitContributions },
       { label: 'Pull requests', value: collection.totalPullRequestContributions },
