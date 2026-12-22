@@ -1,4 +1,4 @@
-"""Converte a família Archivo em contornos para lib/glyphs.json.
+"""Converte a família Archivo em contornos para lib/glyphs.json, usados no texto 3D.
 
 Só é necessário rodar de novo para trocar a fonte ou incluir caracteres.
 

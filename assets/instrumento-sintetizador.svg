@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 84" width="104" height="84" role="img" aria-label="Sintetizador">
-<title>Sintetizador</title>
-<g transform="scale(.875)"><circle cx="48" cy="48" r="47" fill="#2A1216" stroke="#7A5C57"/><path d="M20 38 q7 -20 14 0 t14 0 t14 0 t14 0" fill="none" stroke="#E3AE57" stroke-width="4" stroke-linecap="round"/>
-<circle cx="30" cy="62" r="7.5" fill="#F6E7CF"/><path d="M30 62 L26 57" stroke="#2A1216" stroke-width="2.5"/><circle cx="48" cy="62" r="7.5" fill="#D0693C"/><path d="M48 62 L48 55.5" stroke="#2A1216" stroke-width="2.5"/><circle cx="66" cy="62" r="7.5" fill="#F6E7CF"/><path d="M66 62 L70 57" stroke="#2A1216" stroke-width="2.5"/></g>
-</svg>

@@ -15,10 +15,14 @@ concurrency:
   group: readme-cards
   cancel-in-progress: false
 
+env:
+  BLENDER: blender-5.3.0-linux-x64
+  BLENDER_URL: https://download.blender.org/release/Blender5.3
+
 jobs:
   cards:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
 
@@ -30,14 +34,37 @@ jobs:
         run: node --test ".github/scripts/**/*.test.mjs"
 
       # Se a API falhar, nada é gravado e as imagens anteriores permanecem.
-      - name: Build images
+      - name: Read the current year
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node .github/scripts/build.mjs "$GITHUB_REPOSITORY_OWNER"
+        run: node .github/scripts/build.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/dados.json"
+
+      - name: Restore Blender
+        id: blender
+        uses: actions/cache@v5
+        with:
+          path: ~/blender
+          key: ${{ env.BLENDER }}
+
+      - name: Download Blender
+        if: steps.blender.outputs.cache-hit != 'true'
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -O "$BLENDER_URL/$BLENDER.tar.xz"
+          curl -fsSL --retry 3 "$BLENDER_URL/blender-5.3.0.sha256" | grep " $BLENDER.tar.xz\$" | sha256sum -c -
+          mkdir -p ~/blender
+          tar -xf "$BLENDER.tar.xz" -C ~/blender --strip-components=1
+
+      - name: Render
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libgl1 libsm6 libxfixes3 libxi6 libxkbcommon0 libxrender1 libxxf86vm1 > /dev/null
+          ~/blender/blender -b --factory-startup --python-exit-code 1 \
+            -P .github/scripts/blender/render.py -- "$RUNNER_TEMP/dados.json"
 
       - name: Commit images
         run: |
-          git add assets profile
+          git add README.md profile
           if git diff --cached --quiet; then
             echo "Nada mudou."
             exit 0
@@ -45,6 +72,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: update README cards"
+          git pull --rebase
           git push
 
       # Só avisa: um site fora do ar não deve impedir a atualização dos números.
