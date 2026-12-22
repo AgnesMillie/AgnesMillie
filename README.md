@@ -1,196 +1,100 @@
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║   AGNES MILLIE — UM DISCO EM DOIS LADOS                            ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-<!-- Trocou a arte? Suba o ?v=N das imagens: o cache de imagens do GitHub -->
-<!-- (camo) guarda por URL e serviria a versão antiga por horas.          -->
-<!-- Artes: ./assets/*.svg  — geradas por .github/scripts/gen-art.mjs        -->
-<!-- Cartões: ./profile/*.svg — gerados pelo workflow readme-cards.yml       -->
+<!--
+  As imagens são geradas por .github/scripts/build.mjs.
+  profile/ é refeita todos os dias pelo workflow readme-cards.yml, sempre com os dados do ano vigente.
+-->
 
-<div align="center">
-  <img src="./assets/cover.svg?v=3" width="100%" alt="Agnes Millie, Engenheira de Software Sênior. Capa em formato de disco de vinil tocando em um quarto silencioso." />
-</div>
+<a href="https://agnesmillie.github.io/agnesmillie-portfolio/"><img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Capa de LP com um disco em que cada traço representa um dia de contribuições no ano vigente."></a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=3800&pause=1400&color=C27049&center=true&vCenter=true&width=820&lines=Resolvendo+problemas+complexos+com+software+bem+constru%C3%ADdo;Arquitetura%2C+confiabilidade+e+engenharia+com+prop%C3%B3sito;Sistemas+que+continuam+simples+depois+de+crescer;Cada+entrega%2C+uma+faixa+bem+gravada" alt="Resolvendo problemas complexos com software bem construído" />
-</div>
+Arquitetura de sistemas distribuídos, contratos bem definidos entre módulos e confiabilidade sob carga. O trabalho começa antes do código: entender o problema, reduzir a complexidade e entregar software simples de operar, de testar e de evoluir.
 
-<br/>
+**Disponível para novos projetos.** Atuação a partir do Brasil, em português, inglês e espanhol.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AgnesMillie&color=C27049&style=for-the-badge&label=AUDI%C3%8ANCIA" alt="Visualizações do perfil"/>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AgnesMillie?tab=followers"><img src="https://img.shields.io/github/followers/AgnesMillie?style=for-the-badge&color=7E3B3B&labelColor=241A1B&label=OUVINTES" alt="Seguidores"/></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AgnesMillie?tab=repositories"><img src="https://img.shields.io/github/stars/AgnesMillie?style=for-the-badge&color=D9A864&labelColor=241A1B&label=ESTRELAS" alt="Estrelas"/></a>
-</div>
+<a href="https://agnesmillie.github.io/agnesmillie-portfolio/"><img src="./assets/botao-portfolio.svg" height="46" alt="Ver portfólio"></a>&nbsp;
+<a href="https://github.com/AgnesMillie?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/botao-repositorios-dark.svg"><img src="./assets/botao-repositorios-light.svg" height="46" alt="Ver repositórios"></picture></a>
 
-<br/>
+<br>
 
-<div align="center">
-<table width="98%">
-  <tr>
-    <td width="50%"><a href="#a1"><img src="./assets/item-a1.svg?v=3" width="100%" alt="A1 — Quem está tocando (sobre mim)"/></a></td>
-    <td width="50%"><a href="#b1"><img src="./assets/item-b1.svg?v=3" width="100%" alt="B1 — As gravações (projetos em destaque)"/></a></td>
-  </tr>
-  <tr>
-    <td><a href="#a2"><img src="./assets/item-a2.svg?v=3" width="100%" alt="A2 — O repertório (especialidades)"/></a></td>
-    <td><a href="#b2"><img src="./assets/item-b2.svg?v=3" width="100%" alt="B2 — Rotação (métricas e contribuições)"/></a></td>
-  </tr>
-  <tr>
-    <td><a href="#a3"><img src="./assets/item-a3.svg?v=3" width="100%" alt="A3 — Os instrumentos (stack tecnológico)"/></a></td>
-    <td><a href="#b3"><img src="./assets/item-b3.svg?v=3" width="100%" alt="B3 — Faixas bônus (conquistas)"/></a></td>
-  </tr>
-</table>
-</div>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-projetos-dark.svg"><img src="./assets/titulo-projetos-light.svg" height="48" alt="Projetos"></picture></h2>
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+Projetos autorais de código aberto, do backend à interface.
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                        A1 · QUEM ESTÁ TOCANDO                         -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+<p>
+<a href="https://github.com/AgnesMillie/eventflow-platform"><img src="./assets/projeto-eventflow.svg" width="400" alt="EventFlow: gestão de eventos com autenticação e permissões por papel de acesso. NestJS, React, TypeScript, MySQL e Docker."></a>
+<a href="https://github.com/AgnesMillie/apex-monitor"><img src="./assets/projeto-apex-monitor.svg" width="400" alt="Apex Monitor: monitoramento da saúde de APIs em microsserviços independentes. Node.js, TypeScript, Express, MySQL e Docker."></a>
+<a href="https://github.com/AgnesMillie/developer-snapshot-api"><img src="./assets/projeto-developer-snapshot.svg" width="400" alt="Developer Snapshot: análise qualitativa de perfis do GitHub a partir do código público. Python, FastAPI, React, TypeScript e Docker."></a>
+<a href="https://github.com/AgnesMillie/Audyn-2.0"><img src="./assets/projeto-audyn.svg" width="400" alt="Audyn 2.0: player de música para desktop, com biblioteca local e playlists. Rust, Tauri, React, TypeScript e SQLite."></a>
+</p>
 
-<a id="a1"></a>
-<img src="./assets/track-a1.svg?v=3" width="100%" alt="Faixa A1: Quem está tocando. Sobre mim."/>
+<br>
 
-<table align="center" width="92%">
-  <tr>
-    <td width="56%" valign="top">
-      <br/>
-      <h3>Agnes Millie</h3>
-      <p>
-        <strong>Engenheira de Software Sênior.</strong> Resolvo problemas complexos com software bem construído e engenharia com propósito.
-      </p>
-      <p>
-        Trabalho onde a decisão técnica tem consequência: arquitetura de sistemas distribuídos, contratos bem definidos entre módulos, confiabilidade sob carga e código que continua simples depois de crescer.
-      </p>
-      <p>
-        Gosto do trabalho silencioso — o que se faz antes de a complexidade virar dívida. Entre uma entrega e outra, café quente e um disco girando.
-      </p>
-      <blockquote>
-        <em>“Engenharia não é adicionar o que impressiona: é remover o que não precisa existir.”</em>
-      </blockquote>
-      <br/>
-      <p>
-        <img src="./assets/tags.svg?v=3" alt="Brasil · Aberta a novos projetos · PT, EN e ES"/>
-      </p>
-      <p>
-        <a href="https://agnesmillie.github.io/agnesmillie-portfolio/"><img src="./assets/btn-portfolio.svg?v=3" alt="Ouvir o disco inteiro: visitar o portfólio"/></a>
-      </p>
-      <br/>
-    </td>
-    <td width="44%" valign="center" align="center">
-      <br/>
-      <img src="./profile/stats.svg?v=3" alt="Estatísticas do GitHub de Agnes Millie" />
-      <br/><br/>
-      <img src="./profile/top-langs.svg?v=3" alt="Linguagens mais usadas" />
-      <br/>
-    </td>
-  </tr>
-</table>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-areas-dark.svg"><img src="./assets/titulo-areas-light.svg" height="48" alt="Áreas de atuação"></picture></h2>
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+<img src="./assets/area-full-stack.svg" width="76" height="104" align="left" alt="">
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                          A2 · O REPERTÓRIO                            -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+**Desenvolvimento full stack**<br>
+Interfaces modernas e APIs robustas, do frontend ao backend corporativo.<br>
+`React` `Next.js` `Angular` `Vue` `Redux` `Flutter` `Node.js` `Express` `NestJS` `Laravel` `Django` `Jest`
 
-<a id="a2"></a>
-<img src="./assets/track-a2.svg?v=3" width="100%" alt="Faixa A2: O repertório. Especialidades."/>
+<br clear="all">
 
-<div align="center">
-  <img src="./assets/skills.svg?v=3" width="98%" alt="Seis áreas de especialidade, cada uma com as tecnologias e o nível declarado"/>
-</div>
+<img src="./assets/area-devops.svg" width="76" height="104" align="left" alt="">
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+**Arquitetura e DevOps**<br>
+Infraestrutura escalável, entrega contínua e orquestração de microsserviços.<br>
+`Docker` `Kubernetes` `Terraform` `AWS` `Azure` `GCP` `Nginx` `Linux` `Grafana`
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                        A3 · OS INSTRUMENTOS                           -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+<br clear="all">
 
-<a id="a3"></a>
-<img src="./assets/track-a3.svg?v=3" width="100%" alt="Faixa A3: Os instrumentos. Stack tecnológico."/>
+<img src="./assets/area-ia.svg" width="76" height="104" align="left" alt="">
 
-<div align="center">
-  <img src="./assets/stack.svg?v=3" width="98%" alt="Ficha técnica do stack: linguagens, frameworks, dados, nuvem e ferramentas"/>
-</div>
+**Inteligência artificial e automação**<br>
+Aprendizado de máquina, processamento de linguagem natural e automação de processos empresariais.<br>
+`Python` `TensorFlow` `PyTorch` `OpenCV`
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+<br clear="all">
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                          B1 · AS GRAVAÇÕES                            -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+<img src="./assets/area-dados.svg" width="76" height="104" align="left" alt="">
 
-<a id="b1"></a>
-<img src="./assets/track-b1.svg?v=3" width="100%" alt="Faixa B1: As gravações. Projetos em destaque."/>
+**Dados e persistência**<br>
+Modelagem, desempenho e integridade em bancos relacionais e NoSQL.<br>
+`PostgreSQL` `MySQL` `SQLite` `MongoDB` `Redis` `Elasticsearch` `Supabase` `Firebase` `Prisma`
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/AgnesMillie/eventflow-platform"><img src="./profile/pin-eventflow-platform.svg?v=3" alt="eventflow-platform"/></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/AgnesMillie/apex-monitor"><img src="./profile/pin-apex-monitor.svg?v=3" alt="apex-monitor"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/AgnesMillie/developer-snapshot-api"><img src="./profile/pin-developer-snapshot-api.svg?v=3" alt="developer-snapshot-api"/></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/AgnesMillie/Audyn-2.0"><img src="./profile/pin-audyn-2.0.svg?v=3" alt="Audyn-2.0"/></a>
-    </td>
-  </tr>
-</table>
+<br clear="all">
 
-<br/>
+<img src="./assets/area-integracao.svg" width="76" height="104" align="left" alt="">
 
-<a href="https://github.com/AgnesMillie?tab=repositories"><img src="./assets/btn-repos.svg?v=3" alt="Catálogo completo: todos os repositórios"/></a>
+**Integração de sistemas**<br>
+REST, GraphQL, mensageria e integrações corporativas complexas.<br>
+`GraphQL` `FastAPI` `Spring` `Kafka` `Postman`
 
-</div>
+<br clear="all">
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+<img src="./assets/area-interface.svg" width="76" height="104" align="left" alt="">
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                             B2 · ROTAÇÃO                              -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+**Interface e design systems**<br>
+Experiências digitais claras, acessíveis e consistentes.<br>
+`Figma` `Tailwind` `Sass` `Material UI`
 
-<a id="b2"></a>
-<img src="./assets/track-b2.svg?v=3" width="100%" alt="Faixa B2: Rotação. Métricas e contribuições."/>
+<br clear="all">
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AgnesMillie&hide_border=true&background=241A1B&stroke=7E3B3B&ring=C27049&fire=D9A864&currStreakLabel=D9A864&sideLabels=EFE1CD&dates=B79E92&sideNums=EFE1CD&currStreakNum=EFE1CD&excludeDaysLabel=B79E92" alt="Sequência de contribuições no GitHub" />
-</div>
+**Linguagens:** Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin.<br>
+**Nível especialista:** React, Node.js, Docker, Python, PostgreSQL, APIs REST e Tailwind.<br>
+**Nível avançado:** AWS, TensorFlow, MongoDB, GraphQL e Figma.<br>
+**No dia a dia:** Git, GitHub, GitLab, Jira e VS Code.
 
-<br/>
+<br>
 
-<div align="center">
-  <img src="./profile/activity-graph.svg?v=3" width="96%" alt="Contribuições das últimas 52 semanas desenhadas como a forma de onda de uma faixa" />
-</div>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-ano-dark.svg"><img src="./assets/titulo-ano-light.svg" height="48" alt="O ano em curso"></picture></h2>
 
-<img src="./assets/groove.svg?v=3" width="100%" alt=""/>
+Contribuições registradas pelo GitHub desde 1º de janeiro, com atualização diária.
 
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                           B3 · FAIXAS BÔNUS                           -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/total-dark.svg"><img src="./profile/total-light.svg" width="400" alt="Total de contribuições no ano vigente, por tipo de atividade."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/meses-dark.svg"><img src="./profile/meses-light.svg" width="400" alt="Gráfico de contribuições por mês no ano vigente."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/ritmo-dark.svg"><img src="./profile/ritmo-light.svg" width="400" alt="Dias com atividade, maior sequência, melhor dia e média semanal no ano vigente."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/linguagens-dark.svg"><img src="./profile/linguagens-light.svg" width="400" alt="Linguagens mais presentes nos projetos públicos."></picture>
+</p>
 
-<a id="b3"></a>
-<img src="./assets/track-b3.svg?v=3" width="100%" alt="Faixa B3: Faixas bônus. Conquistas."/>
+<br>
 
-<div align="center">
-  <img src="./profile/trophies.svg?v=3" width="96%" alt="Conquistas do GitHub apresentadas como fichas de faixa, cada uma com seu selo" />
-</div>
-
-<br/>
-
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                            FIM DO LADO B                              -->
-<!-- ══════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <img src="./assets/outro.svg?v=3" width="100%" alt="Fim do lado B. Obrigada por ouvir até o fim."/>
-</div>
-
-<div align="center">
-  <sub><em>“O conhecimento compartilhado é o único bem que cresce ao ser distribuído.”</em></sub>
-</div>
+> O conhecimento compartilhado é o único bem que cresce ao ser distribuído.
