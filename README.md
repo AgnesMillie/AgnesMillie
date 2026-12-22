@@ -5,8 +5,14 @@
 
 <img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2026, e a agulha está em 22 de dezembro.">
 
-**Lado A:** [Quem está tocando](#a1), [As gravações](#a2), [O repertório](#a3)<br>
-**Lado B:** [Os instrumentos](#b1), [Rotação](#b2), [Faixas bônus](#b3)
+<p>
+<a href="#a1"><img src="./assets/indice-a1.webp" width="276" alt="A1. Quem está tocando"></a>
+<a href="#a2"><img src="./assets/indice-a2.webp" width="276" alt="A2. As gravações"></a>
+<a href="#a3"><img src="./assets/indice-a3.webp" width="276" alt="A3. O repertório"></a>
+<a href="#b1"><img src="./assets/indice-b1.webp" width="276" alt="B1. Os instrumentos"></a>
+<a href="#b2"><img src="./assets/indice-b2.webp" width="276" alt="B2. Rotação"></a>
+<a href="#b3"><img src="./assets/indice-b3.webp" width="276" alt="B3. Faixas bônus"></a>
+</p>
 
 <br>
 

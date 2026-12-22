@@ -566,6 +566,34 @@ def track(position, label):
     return build
 
 
+def selector(position, label):
+    """Índice: tecla de jukebox com a etiqueta de papel da faixa. Latão no lado A, cobre no lado B."""
+
+    def build(_data):
+        width, height = 276, 60
+        stage = Stage(width, height, tilt=14, transparent=True)
+        stage.evening(0.9, 1.1)
+        flat = math.cos(stage.tilt)
+        center = stage.at(width / 2, height / 2 + 1)
+        slab(2.68, 0.5 / flat, 0.08, 0.09, brass(0.22), center, 0.02)
+        slab(2.62, 0.44 / flat, 0.1, 0.07, lacquer("#2A0E13"), center, 0.015)
+        # etiqueta de papel, presa sob um filete em cima e outro embaixo
+        card = stage.at(164, height / 2 + 1, 0.1)
+        box((2.06, 0.37 / flat, 0.008), paper(CREAM), card, 0)
+        for side in (-1, 1):
+            box((2.06, 0.022, 0.003), ink("#8C2B33"), card + Vector((0, side * 0.15 / flat, 0.008)), 0)
+        size = min(20, 20 * 1.88 / measure(label, 20, "bold"))
+        text(label, stage.at(164, height / 2 + 7.5, 0.109), size, ink(), "bold", "middle")
+        # tecla
+        key = stage.at(34, height / 2 + 1, 0.1)
+        side_a = position[0] == "A"
+        slab(0.46, 0.38 / flat, 0.14, 0.09, material("Tecla", BRASS if side_a else COPPER, 0.3, coat=0.8), key, 0.045)
+        text(position, stage.at(34, height / 2 + 7.5, 0.24), 20, ink(WINE), "bold", "middle", 0.008)
+        return stage
+
+    return build
+
+
 def button(label, play):
     def build(_data):
         left = 54 if play else 30
@@ -606,6 +634,7 @@ FIXED = {
     **{f"disco-{name}": project(name) for name in PROJECTS},
     **{f"instrumento-{model.__name__}": instrument(model) for model in (teclado, bateria, sintetizador, acervo, plugue, fones)},
     **{f"faixa-{position.lower()}": track(position, label) for position, label in TRACKS.items()},
+    **{f"indice-{position.lower()}": selector(position, label) for position, label in TRACKS.items()},
     "botao-portfolio": button("Visitar o portfólio", True),
     "botao-catalogo": button("Ver o catálogo completo", False),
     "encerramento": encerramento,
