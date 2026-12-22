@@ -100,7 +100,7 @@ A mesa de som mostra o peso de cada linguagem nos projetos públicos.
 
 As contribuições do ano no visor do amplificador: uma coluna por semana, com atualização diária.
 
-<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 962 contribuições em 2026, até 22 de dezembro. Commits públicos: 49. Pull requests: 12. Atividade privada: 901.">
+<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 963 contribuições em 2026, até 22 de dezembro. Commits públicos: 50. Pull requests: 12. Atividade privada: 901.">
 
 <br>
 
