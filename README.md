@@ -99,13 +99,13 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <h2 id="b2"><a href="#b2"><img src="./assets/faixa-b2.webp" height="68" alt="B2. Rotação"></a></h2>
 
-<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 998 contribuições em 2026, até 22 de dezembro. Commits públicos: 57. Pull requests: 12. Atividade privada: 929.">
+<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 1.000 contribuições em 2026, até 22 de dezembro. Commits públicos: 57. Pull requests: 12. Atividade privada: 931.">
 
 <br>
 
 <h2 id="b3"><a href="#b3"><img src="./assets/faixa-b3.webp" height="68" alt="B3. Faixas bônus"></a></h2>
 
-<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 64 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 19,6 por semana.">
+<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 64 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 19,7 por semana.">
 
 <br>
 
