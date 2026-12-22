@@ -18,13 +18,10 @@
 
 <h2 id="a1"><a href="#a1"><img src="./assets/faixa-a1.webp" height="68" alt="A1. Quem está tocando"></a></h2>
 
-### Software que continua simples depois de crescer
-
-Arquitetura de sistemas distribuídos, contratos bem definidos entre módulos e confiabilidade sob carga. Boa parte desse trabalho é silenciosa: remover o que não precisa existir antes que a complexidade vire dívida.
-
-Entre uma entrega e outra, café quente e um disco girando.
-
-**Disponível para novos projetos**, a partir do Brasil, em português, inglês e espanhol.
+<p>
+<img src="./assets/encarte.webp" width="408" alt="Software que continua simples depois de crescer. Arquitetura de sistemas distribuídos, contratos bem definidos entre módulos e confiabilidade sob carga. Boa parte desse trabalho é silenciosa: remover o que não precisa existir antes que a complexidade vire dívida. Entre uma entrega e outra, café quente e um disco girando.">
+<img src="./assets/credencial.webp" width="408" alt="Disponível para novos projetos, a partir do Brasil, em português, inglês e espanhol.">
+</p>
 
 <a href="https://agnesmillie.github.io/agnesmillie-portfolio/"><img src="./assets/botao-portfolio.webp" height="54" alt="Visitar o portfólio"></a>
 
@@ -91,12 +88,12 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <img src="./profile/mesa-de-som.webp" width="100%" alt="Mesa de som com uma linguagem por canal: TypeScript 46%, HTML 20%, CSS 15%, JavaScript 10%, Python 5%.">
 
-<table>
-<tr><th align="left">Linguagens</th><td>Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin</td></tr>
-<tr><th align="left">Nível especialista</th><td>React, Node.js, Docker, Python, PostgreSQL, APIs REST e Tailwind</td></tr>
-<tr><th align="left">Nível avançado</th><td>AWS, TensorFlow, MongoDB, GraphQL e Figma</td></tr>
-<tr><th align="left">No dia a dia</th><td>Git, GitHub, GitLab, Jira e VS Code</td></tr>
-</table>
+<p>
+<img src="./assets/pedal-linguagens.webp" width="408" alt="Linguagens: Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin.">
+<img src="./assets/pedal-especialista.webp" width="408" alt="Nível especialista: React, Node.js, Docker, Python, PostgreSQL, APIs REST e Tailwind.">
+<img src="./assets/pedal-avancado.webp" width="408" alt="Nível avançado: AWS, TensorFlow, MongoDB, GraphQL e Figma.">
+<img src="./assets/pedal-dia-a-dia.webp" width="408" alt="No dia a dia: Git, GitHub, GitLab, Jira e VS Code.">
+</p>
 
 <br>
 

@@ -252,8 +252,8 @@ def rotacao(data):
 # ── mesa de som: uma linguagem por canal ──────────────────────────────────
 
 
-def knob(location, radius, turn, color=VINYL):
-    g = group(location, (0, 0, turn))
+def knob(location, radius, turn, color=VINYL, parent=None):
+    g = group(location, (0, 0, turn), parent)
     lathe([(0, 0), (radius * 1.25, 0), (radius * 1.2, 0.02), (radius, 0.03), (radius * 0.92, 0.2), (radius * 0.84, 0.22), (0, 0.22)], material("Botão", color, 0.35, coat=0.4), parent=g)
     disc(radius * 0.7, 0.012, brass(0.25), (0, 0, 0.215), parent=g)
     box((0.03, radius * 0.6, 0.008), ink(WINE), (0, radius * 0.4, 0.225), 0, parent=g)
@@ -437,6 +437,121 @@ def project(name):
         for i, line in enumerate(summary):
             text(line, (-1.75, -0.81 - i * 0.215, 0.061), 17.5, ink(color), parent=g)
         text(tools, (-1.75, -1.36, 0.061), 15.5, ink(color), "bold", parent=g)
+        return stage
+
+    return build
+
+
+# ── quem está tocando: encarte e credencial ───────────────────────────────
+
+
+def wrap(content, size, width, style="text"):
+    """Quebra o texto em linhas de até `width` unidades."""
+    lines = [""]
+    for word in content.split():
+        longer = f"{lines[-1]} {word}".strip()
+        if lines[-1] and measure(longer, size, style) > width:
+            lines.append(word)
+        else:
+            lines[-1] = longer
+    return lines
+
+
+def encarte(_data):
+    """Folha do encarte, com o texto de apresentação e a marca da xícara."""
+    stage = Stage(408, 360, tilt=12)
+    table(stage)
+    stage.evening(0.8)
+    g = group(stage.at(204, 182), (0, 0, 0.012))
+    box((3.74, 3.34, 0.012), paper("#D9C39A"), (0.05, -0.04, 0), 0, (0, 0, -0.03), g)
+    box((3.74, 3.34, 0.02), paper(CREAM), (0, 0, 0.014), 0.004, parent=g)
+    stain = material("Marca de café", "#C99B6B", 0.8)
+    for radius, width in ((0.36, 0.02), (0.33, 0.007)):
+        lathe([(radius, 0), (radius, 0.0015), (radius + width, 0.0015), (radius + width, 0)], stain, (1.4, -1.2, 0.034), parent=g)
+    y = 1.17
+    for line in ("Software que continua", "simples depois de crescer"):
+        text(line, (-1.66, y, 0.035), 37, ink("#8C2B33"), "display", parent=g, depth=0.008)
+        y -= 0.37
+    y -= 0.04
+    for paragraph, width in (
+        ("Arquitetura de sistemas distribuídos, contratos bem definidos entre módulos e confiabilidade sob carga.", 3.36),
+        ("Boa parte desse trabalho é silenciosa: remover o que não precisa existir antes que a complexidade vire dívida.", 3.36),
+        ("Entre uma entrega e outra, café quente e um disco girando.", 2.6),
+    ):
+        for line in wrap(paragraph, 18, width):
+            text(line, (-1.65, y, 0.035), 18, ink(), parent=g)
+            y -= 0.235
+        y -= 0.09
+    return stage
+
+
+def credencial(_data):
+    """Credencial de turnê, pendurada no cordão."""
+    stage = Stage(408, 360, tilt=12)
+    table(stage)
+    stage.evening(0.8)
+    g = group(stage.at(204, 206), (0, 0, -0.02))
+    for side in (-1, 1):
+        # as duas pontas do cordão se encontram no mosquetão
+        strap = group((side * 0.42, 1.92, 0.05 + 0.02 * side), (0, 0, -side * 0.75), g)
+        box((0.2, 1.5, 0.02), material("Cordão", COPPER, 0.75, bump=(70, 0.4)), (0, 0, 0), 0.004, parent=strap)
+    slab(3.6, 2.76, 0.05, 0.16, brass(0.25), (0, 0, 0), 0.015, parent=g)
+    slab(3.54, 2.7, 0.07, 0.14, lacquer(OXBLOOD), (0, 0, 0), 0.015, parent=g)
+    slab(0.62, 0.13, 0.006, 0.06, rubber(), (0, 1.17, 0.068), 0, parent=g)
+    slab(0.2, 0.42, 0.05, 0.05, steel(0.2), (0, 1.32, 0.07), 0.015, parent=g)
+    letters = material("Letra", CREAM, 0.32, coat=0.6)
+    size = 3.1 / measure("Disponível", 1, "display")
+    text("Disponível", (0, 0.24, 0.07), size, letters, "display", "middle", 0.03, 0.004, parent=g)
+    text("para novos projetos", (0, -0.2, 0.07), 32, material("Letra de latão", BRASS, 0.4, coat=0.5), "bold", "middle", 0.012, parent=g)
+    slab(3.3, 0.76, 0.008, 0.06, paper(CREAM), (0, -0.84, 0.07), 0.002, parent=g)
+    for i, line in enumerate(("A partir do Brasil, em", "português, inglês e espanhol")):
+        text(line, (0, -0.77 - i * 0.26, 0.08), 21, ink(), "bold" if i else "text", "middle", parent=g)
+    return stage
+
+
+# ── ferramentas: pedais de efeito ligados em série ────────────────────────
+
+# Título, linhas de ferramentas, cor do pedal, cor da tinta, marcas do botão e quantas estão acesas.
+# Nos níveis, o botão mostra a intensidade. Nas listas, há uma marca por item.
+PEDALS = {
+    "linguagens": ("Linguagens", ["Python, Java,", "TypeScript, JavaScript,", "Go, C#, PHP e Kotlin"], BRASS, WINE, 8, 8),
+    "especialista": ("Nível especialista", ["React, Node.js, Docker,", "Python, PostgreSQL,", "APIs REST e Tailwind"], OXBLOOD, CREAM, 11, 11),
+    "avancado": ("Nível avançado", ["AWS, TensorFlow,", "MongoDB, GraphQL", "e Figma"], COPPER, WINE, 11, 8),
+    "dia-a-dia": ("No dia a dia", ["Git, GitHub, GitLab,", "Jira e VS Code"], CREAM, WINE, 5, 5),
+}
+
+
+def pedal(name):
+    def build(_data):
+        title, tools, body, color, marks, lit = PEDALS[name]
+        stage = Stage(408, 236, tilt=14)
+        table(stage)
+        stage.evening(0.8)
+        g = group(stage.at(204, 120))
+        # o cabo sai na mesma altura dos dois lados e continua no pedal vizinho
+        for side in (-1, 1):
+            tube([(side * 1.7, 0.1, 0.17), (side * 2.6, 0.1, 0.17)], 0.05, rubber("#1A1113"), smooth=False, parent=g)
+            lathe([(0, 0), (0.085, 0), (0.085, 0.2), (0.06, 0.24), (0, 0.24)], steel(0.22), (side * 1.68, 0.1, 0.17), (0, side * math.pi / 2, 0), g)
+        slab(3.46, 2.04, 0.34, 0.14, lacquer(body), (0, 0, 0), 0.05, parent=g)
+        top = 0.34
+        text(title, (-1.52, 0.45, top), 37, ink(color), "display", parent=g, depth=0.012)
+        for i, line in enumerate(tools):
+            text(line, (-1.51, 0.04 - i * 0.29, top), 20, ink(color), "bold", parent=g)
+        # botão com escala luminosa: da esquerda embaixo à direita embaixo
+        x, y = 1.2, 0.44
+        disc(0.4, 0.012, material("Visor", "#0B0607", 0.18, coat=1.0), (x, y, top), 0.004, parent=g)
+        start, sweep = math.radians(225), math.radians(270)
+        angles = [start - sweep * i / (marks - 1) for i in range(marks)]
+        dots = [
+            (Matrix.Rotation(angle, 4, "Z") @ Matrix.Translation((0.325, 0, 0)), (0.07, 0.042, 0.018), tone(0.35 + 0.6 * i / marks) if i < lit else rgb("#3A1B1D"))
+            for i, angle in enumerate(angles)
+        ]
+        blades(dots, vertex_glow(0.9), g, (x, y, top + 0.012))
+        knob((x, y, top + 0.012), 0.17, angles[lit - 1] - math.pi / 2, parent=g)
+        # chave de pé
+        lathe([(0, 0), (0.24, 0), (0.24, 0.03), (0.2, 0.045), (0, 0.045)], steel(0.25), (x, -0.52, top), parent=g, segments=6, smooth=20)
+        lathe([(0, 0), (0.15, 0), (0.15, 0.12), (0.12, 0.16), (0, 0.17)], steel(0.16), (x, -0.52, top + 0.04), parent=g)
+        disc(0.035, 0.03, glow("#FF7A3C", 14), (x - 0.38, -0.52, top), 0.01, parent=g)
         return stage
 
     return build
@@ -631,6 +746,9 @@ LIVE = {"capa": capa, "rotacao": rotacao, "mesa-de-som": mesa, "faixas-bonus": b
 
 # Só mudam quando a arte muda.
 FIXED = {
+    "encarte": encarte,
+    "credencial": credencial,
+    **{f"pedal-{name}": pedal(name) for name in PEDALS},
     **{f"disco-{name}": project(name) for name in PROJECTS},
     **{f"instrumento-{model.__name__}": instrument(model) for model in (teclado, bateria, sintetizador, acervo, plugue, fones)},
     **{f"faixa-{position.lower()}": track(position, label) for position, label in TRACKS.items()},
