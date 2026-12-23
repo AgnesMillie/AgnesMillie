@@ -3,7 +3,7 @@
   profile/ é renderizada de novo todos os dias pelo workflow readme-cards.yml, com os dados do ano vigente.
 -->
 
-<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2026, e a agulha está em 22 de dezembro.">
+<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2026, e a agulha está em 23 de dezembro.">
 
 <p>
 <a href="#a1"><img src="./assets/indice-a1.webp" width="276" alt="A1. Quem está tocando"></a>
@@ -86,7 +86,7 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <h2 id="b1"><a href="#b1"><img src="./assets/faixa-b1.webp" height="68" alt="B1. Os instrumentos"></a></h2>
 
-<img src="./profile/mesa-de-som.webp" width="100%" alt="Mesa de som com uma linguagem por canal: TypeScript 46%, HTML 20%, CSS 15%, JavaScript 10%, Python 5%.">
+<img src="./profile/mesa-de-som.webp" width="100%" alt="Mesa de som com uma linguagem por canal: TypeScript 72%, CSS 13%, JavaScript 6%, Python 4%, Rust 2%.">
 
 <p>
 <img src="./assets/pedal-linguagens.webp" width="408" alt="Linguagens: Python, Java, TypeScript, JavaScript, Go, C#, PHP e Kotlin.">
@@ -99,13 +99,13 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <h2 id="b2"><a href="#b2"><img src="./assets/faixa-b2.webp" height="68" alt="B2. Rotação"></a></h2>
 
-<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 1.000 contribuições em 2026, até 22 de dezembro. Commits públicos: 57. Pull requests: 12. Atividade privada: 931.">
+<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 1.013 contribuições em 2026, até 23 de dezembro. Commits públicos: 68. Pull requests: 12. Atividade privada: 933.">
 
 <br>
 
 <h2 id="b3"><a href="#b3"><img src="./assets/faixa-b3.webp" height="68" alt="B3. Faixas bônus"></a></h2>
 
-<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 64 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 19,7 por semana.">
+<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 64 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 19,9 por semana.">
 
 <br>
 
