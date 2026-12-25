@@ -3,7 +3,7 @@
   profile/ é renderizada de novo todos os dias pelo workflow readme-cards.yml, com os dados do ano vigente.
 -->
 
-<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2026, e a agulha está em 24 de dezembro.">
+<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2026, e a agulha está em 25 de dezembro.">
 
 <p>
 <a href="#a1"><img src="./assets/indice-a1.webp" width="276" alt="A1. Quem está tocando"></a>
@@ -99,13 +99,13 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <h2 id="b2"><a href="#b2"><img src="./assets/faixa-b2.webp" height="68" alt="B2. Rotação"></a></h2>
 
-<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 1.039 contribuições em 2026, até 24 de dezembro. Commits públicos: 68. Pull requests: 12. Atividade privada: 959.">
+<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 1.045 contribuições em 2026, até 25 de dezembro. Commits públicos: 68. Pull requests: 12. Atividade privada: 965.">
 
 <br>
 
 <h2 id="b3"><a href="#b3"><img src="./assets/faixa-b3.webp" height="68" alt="B3. Faixas bônus"></a></h2>
 
-<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 65 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 20,3 por semana.">
+<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2026 em compactos: 66 dias ativos, 11 dias seguidos, 97 contribuições no melhor dia (7 de novembro) e média de 20,4 por semana.">
 
 <br>
 
