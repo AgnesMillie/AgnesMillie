@@ -3,7 +3,7 @@
   profile/ é renderizada de novo todos os dias pelo workflow readme-cards.yml, com os dados do ano vigente.
 -->
 
-<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2027, e a agulha está em 1º de janeiro.">
+<img src="./profile/capa.svg" width="100%" alt="Agnes Millie, Engenharia de Software Sênior. Mesa de escuta vista de cima, com café e um toca-discos. No disco, cada lâmina em relevo é um dia de 2027, e a agulha está em 2 de janeiro.">
 
 <p>
 <a href="#a1"><img src="./assets/indice-a1.webp" width="276" alt="A1. Quem está tocando"></a>
@@ -99,13 +99,13 @@ Experiências claras, acessíveis e consistentes.<br>
 
 <h2 id="b2"><a href="#b2"><img src="./assets/faixa-b2.webp" height="68" alt="B2. Rotação"></a></h2>
 
-<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 0 contribuições em 2027, até 1º de janeiro.">
+<img src="./profile/rotacao.webp" width="100%" alt="Visor de amplificador: 18 contribuições em 2027, até 2 de janeiro. Atividade privada: 18.">
 
 <br>
 
 <h2 id="b3"><a href="#b3"><img src="./assets/faixa-b3.webp" height="68" alt="B3. Faixas bônus"></a></h2>
 
-<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2027 em compactos: 0 dias ativos, 0 dias seguidos, 0 contribuições no melhor dia (1º de janeiro) e média de 0 por semana.">
+<img src="./profile/faixas-bonus.webp" width="100%" alt="Recordes de 2027 em compactos: 1 dias ativos, 1 dias seguidos, 18 contribuições no melhor dia (1º de janeiro) e média de 63 por semana.">
 
 <br>
 
